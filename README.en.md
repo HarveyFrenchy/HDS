@@ -58,11 +58,25 @@ In the Studio: Settings → Paired devices → “Install HDS on a device”. Th
 HDS works on your local network. It only contacts the Internet for:
 - **the weather** (Open-Meteo);
 - **the place name**, only when you click “Locate me” (OpenStreetMap);
-- **Speedtest and ping**, only if you use these widgets;
+- **Speedtest** (Speedtest.net, or Cloudflare as a fallback) **and ping**, only if you use these widgets;
 - **the adb tool** (Google), only when you click its download button;
 - **the site of a news feed**, only if you use this widget. It sees your PC’s Internet address, just like when you open its page;
 - **Discord and Twitch**, only if you connect their plugin;
 - **updates** (one request to GitHub), only when you click “Check for updates” or if the automatic check is on.
 
-## Licenses
-Lucide icons (lucide.dev), ISC license. The other licenses are shipped with the application.
+## Suggestions and problems
+An idea for an improvement, a missing feature, a problem? Post it in the [**Issues**](https://github.com/HarveyFrenchy/HDS/issues) tab (“New issue” button), in French or English. A free GitHub account is enough. I read everything, but I cannot promise to do it all. Messages are public: do not include any password, token or personal data.
+
+## Terms of use
+© 2026 HarveyFrenchy. HDS is free for personal use, including during your streams. Please do not resell it or redistribute a modified version without my permission. Third-party components keep their own licenses.
+
+HDS is a personal project, provided “as is”, without warranty. You use it at your own risk. To the extent permitted by law, the author is not liable for any damage or data loss related to its use.
+
+HDS is an independent project. It is not affiliated with or endorsed by Elgato, Corsair, Discord, Twitch, YouTube, Steam, OBS or the other brands mentioned. These trademarks belong to their owners.
+
+## Licenses and credits
+- Weather data by [Open-Meteo.com](https://open-meteo.com/) ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)).
+- Place names: [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright) (ODbL).
+- Icons: [Lucide](https://lucide.dev), ISC license.
+- Flags on the infographics: [flag-icons](https://github.com/lipis/flag-icons), MIT license ([text](docs/LICENCE_flag-icons.txt)).
+- The other licenses are shipped with the application.

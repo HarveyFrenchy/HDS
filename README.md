@@ -52,11 +52,25 @@ Dans le Studio : Paramètres → Appareils associés → « Installer HDS sur un
 HDS fonctionne sur ton réseau local. Il ne contacte Internet que pour :
 - **la météo** (Open-Meteo) ;
 - **le nom du lieu**, seulement quand tu cliques sur « Me localiser » (OpenStreetMap) ;
-- **le Speedtest et le ping**, seulement si tu utilises ces widgets ;
+- **le Speedtest** (Speedtest.net, ou Cloudflare en secours) **et le ping**, seulement si tu utilises ces widgets ;
 - **l'outil adb** (Google), seulement quand tu cliques sur son bouton de téléchargement ;
 - **le site d'un flux d'actualités**, seulement si tu utilises ce widget. Il voit l'adresse Internet de ton PC, comme quand tu ouvres sa page ;
 - **Discord et Twitch**, seulement si tu connectes leur plugin ;
 - **les mises à jour** (une demande à GitHub), seulement quand tu cliques sur « Rechercher des mises à jour » ou si la recherche automatique est cochée.
 
-## Licences
-Icônes Lucide (lucide.dev), licence ISC. Les autres licences sont livrées avec l'application.
+## Suggestions et problèmes
+Une idée d'amélioration, une fonction qui te manque, un problème ? Écris-le dans l'onglet [**Issues**](https://github.com/HarveyFrenchy/HDS/issues) (bouton « New issue »), en français ou en anglais. Un compte GitHub gratuit suffit. Je lis tout, sans pouvoir promettre de tout faire. Les messages sont publics : n'y mets ni mot de passe, ni jeton, ni donnée personnelle.
+
+## Conditions d'utilisation
+© 2026 HarveyFrenchy. HDS est gratuit pour un usage personnel, y compris pendant tes streams. Merci de ne pas le revendre ni le redistribuer modifié sans mon accord. Les composants tiers gardent leur propre licence.
+
+HDS est un projet personnel, fourni « tel quel », sans garantie. Tu l'utilises sous ta responsabilité. Dans les limites permises par la loi, l'auteur n'est pas responsable des dommages ou pertes de données liés à son utilisation.
+
+HDS est un projet indépendant, ni affilié à Elgato, Corsair, Discord, Twitch, YouTube, Steam, OBS ou aux autres marques citées, ni approuvé par elles. Ces marques appartiennent à leurs propriétaires.
+
+## Licences et crédits
+- Données météo : [Open-Meteo.com](https://open-meteo.com/) ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)).
+- Noms de lieux : [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright) (ODbL).
+- Icônes : [Lucide](https://lucide.dev), licence ISC.
+- Drapeaux des infographies : [flag-icons](https://github.com/lipis/flag-icons), licence MIT ([texte](docs/LICENCE_flag-icons.txt)).
+- Les autres licences sont livrées avec l'application.
